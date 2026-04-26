@@ -1,0 +1,105 @@
+/* Full-screen overlay to focus on editing */
+.editor-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.editor-modal {
+  background: #1a1a1a;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* The container for the react-easy-crop component */
+.cropper-container {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background: #000;
+}
+
+.editor-controls {
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+
+.control-group {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-width: 60px;
+  color: #aaa;
+}
+
+/* Toggle buttons for Rect/Circle */
+.control-group button {
+  padding: 6px 14px;
+  background: #333;
+  border: 1px solid #444;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.control-group button.active {
+  background: #007bff;
+  border-color: #007bff;
+}
+
+/* Zoom Slider */
+input[type="range"] {
+  flex: 1;
+  cursor: pointer;
+}
+
+.action-btns {
+  display: flex;
+  gap: 12px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+
+.action-btns .btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #555;
+  color: #ccc;
+}
+
+.btn-primary {
+  background: #007bff;
+  border: none;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+}

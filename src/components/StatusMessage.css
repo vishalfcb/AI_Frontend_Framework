@@ -1,0 +1,27 @@
+.status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-family: 'DM Mono', monospace;
+}
+
+.status-loading {
+  background: rgba(124, 109, 250, 0.1);
+  color: var(--accent2);
+  border: 1px solid rgba(124, 109, 250, 0.2);
+}
+
+.status-success {
+  background: rgba(52, 211, 153, 0.1);
+  color: var(--success);
+  border: 1px solid rgba(52, 211, 153, 0.2);
+}
+
+.status-error {
+  background: rgba(248, 113, 113, 0.1);
+  color: var(--error);
+  border: 1px solid rgba(248, 113, 113, 0.2);
+}

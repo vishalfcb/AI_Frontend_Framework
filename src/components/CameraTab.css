@@ -1,0 +1,85 @@
+.camera-wrap {
+  margin: 2rem 25.5rem 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #000;
+  position: relative;
+  aspect-ratio: 16 / 10;
+  flex-shrink: 0;
+}
+
+.camera-wrap video,
+.camera-wrap canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cam-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface2);
+  flex-direction: column;
+  gap: 1rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.cam-overlay svg {
+  opacity: 0.25;
+}
+
+.capture-ring {
+  position: absolute;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 3px solid white;
+  background: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+}
+
+.capture-ring:hover {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateX(-50%) scale(1.06);
+}
+
+.capture-ring::after {
+  content: '';
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: white;
+}
+
+.cam-preview-section {
+  padding: 1.5rem 2.5rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cam-action-bar {
+  padding: 1.25rem 25.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+.cam-btn-row {
+  display: flex;
+  gap: 10px;
+}

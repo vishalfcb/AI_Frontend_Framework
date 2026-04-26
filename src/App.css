@@ -1,0 +1,16 @@
+.app {
+  min-height: 100vh;
+}
+
+.workspace {
+  display: flex;
+  height: calc(100vh - 113px);
+}
+
+.input-panel {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  flex: 1;
+  min-width: 0;
+}
